@@ -14,6 +14,6 @@ const (
 )
 
 const (
-	DefaultDirPerm  os.FileMode = 0755
-	DefaultFilePerm os.FileMode = 0644
+	DefaultDirPerm  os.FileMode = 0o750
+	DefaultFilePerm os.FileMode = 0o600
 )
